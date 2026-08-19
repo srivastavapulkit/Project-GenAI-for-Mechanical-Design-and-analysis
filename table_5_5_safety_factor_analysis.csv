@@ -1,0 +1,28 @@
+Core_Type,Config,Hemp_Content_pct,Safety_Factor_SS,Safety_Factor_CC,Safety_Factor_CF,Design_Status_SS,Design_Status_CC,Design_Status_CF
+Honeycomb,HIC-H,0.0,3.378,5.344,0.691,Safe,Safe,Critical
+Honeycomb,HIC-H,2.5,3.245,5.027,0.668,Safe,Safe,Critical
+Honeycomb,HIC-H,5.0,3.051,4.584,0.635,Safe,Safe,Critical
+Honeycomb,HIC-M,0.0,2.679,3.802,0.57,Safe,Safe,Critical
+Honeycomb,HIC-M,2.5,2.615,3.675,0.558,Safe,Safe,Critical
+Honeycomb,HIC-M,5.0,2.364,3.202,0.512,Safe,Safe,Critical
+Honeycomb,HIC-L,0.0,1.844,2.318,0.413,Acceptable,Safe,Critical
+Honeycomb,HIC-L,2.5,1.736,2.151,0.392,Acceptable,Safe,Critical
+Honeycomb,HIC-L,5.0,1.587,1.927,0.362,Acceptable,Acceptable,Critical
+Lotus Root,LIC-H,0.0,3.812,6.463,0.763,Safe,Safe,Critical
+Lotus Root,LIC-H,2.5,3.67,6.084,0.74,Safe,Safe,Critical
+Lotus Root,LIC-H,5.0,3.465,5.557,0.706,Safe,Safe,Critical
+Lotus Root,LIC-M,0.0,2.673,3.789,0.569,Safe,Safe,Critical
+Lotus Root,LIC-M,2.5,2.525,3.502,0.542,Safe,Safe,Critical
+Lotus Root,LIC-M,5.0,2.258,3.01,0.492,Safe,Safe,Critical
+Lotus Root,LIC-L,0.0,1.9,2.408,0.424,Acceptable,Safe,Critical
+Lotus Root,LIC-L,2.5,1.787,2.23,0.402,Acceptable,Safe,Critical
+Lotus Root,LIC-L,5.0,1.632,1.992,0.371,Acceptable,Acceptable,Critical
+Beetle Wing,BIC-H,0.0,3.859,6.593,0.771,Safe,Safe,Critical
+Beetle Wing,BIC-H,2.5,3.714,6.199,0.747,Safe,Safe,Critical
+Beetle Wing,BIC-H,5.0,3.503,5.655,0.712,Safe,Safe,Critical
+Beetle Wing,BIC-M,0.0,2.94,4.341,0.616,Safe,Safe,Critical
+Beetle Wing,BIC-M,2.5,2.782,4.011,0.588,Safe,Safe,Critical
+Beetle Wing,BIC-M,5.0,2.496,3.447,0.537,Safe,Safe,Critical
+Beetle Wing,BIC-L,0.0,2.171,2.859,0.476,Safe,Safe,Critical
+Beetle Wing,BIC-L,2.5,2.042,2.64,0.452,Acceptable,Safe,Critical
+Beetle Wing,BIC-L,5.0,1.866,2.353,0.418,Acceptable,Safe,Critical

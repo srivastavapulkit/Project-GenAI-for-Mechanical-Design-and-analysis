@@ -1,0 +1,4 @@
+Core_Design,Core_Density_kg_m3,Shear_Modulus_Gxz_MPa,First_Freq_SS_Hz,First_Freq_CC_Hz,First_Freq_CF_Hz,Buckling_Load_SS_kN,Max_Deflection_SS_mm
+Honeycomb (HIC-M),172.94,95.3,569.5,679.4,274.3,16.46,0.314
+Lotus Root (LIC-M),98.05,95.09,593.2,707.3,285.8,16.42,0.314
+Beetle Wing (BIC-M),105.48,111.64,619.8,754.5,297.1,17.86,0.285

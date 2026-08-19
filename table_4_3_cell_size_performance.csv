@@ -1,0 +1,28 @@
+Core_Design,Hemp_Content_pct,Config,Frequency_fxz_Hz,Base_Material_Density_kg_m3,Core_Density_kg_m3,Shear_Modulus_Gxz_MPa
+Honeycomb,0.0,HIC-H,1236.0,1166,345.2,147.34
+Honeycomb,0.0,HIC-M,986.3,1166,172.94,95.3
+Honeycomb,0.0,HIC-L,738.8,1166,115.53,52.84
+Honeycomb,2.5,HIC-H,1187.0,794,235.07,135.41
+Honeycomb,2.5,HIC-M,966.9,794,117.77,91.32
+Honeycomb,2.5,HIC-L,709.4,794,78.67,48.5
+Honeycomb,5.0,HIC-H,1119.0,732,216.71,119.61
+Honeycomb,5.0,HIC-M,893.0,732,108.57,77.08
+Honeycomb,5.0,HIC-L,668.4,732,72.53,42.81
+Lotus Root,0.0,LIC-H,1392.0,1166,269.08,194.71
+Lotus Root,0.0,LIC-M,951.0,1166,98.06,95.09
+Lotus Root,0.0,LIC-L,761.8,1166,89.69,57.62
+Lotus Root,2.5,LIC-H,1337.0,794,183.23,177.96
+Lotus Root,2.5,LIC-M,913.3,794,66.77,86.15
+Lotus Root,2.5,LIC-L,731.6,794,61.08,52.71
+Lotus Root,5.0,LIC-H,1260.0,732,168.92,156.17
+Lotus Root,5.0,LIC-M,843.5,732,61.56,71.6
+Lotus Root,5.0,LIC-L,689.3,732,56.31,46.35
+Beetle Wing,0.0,BIC-H,1400.0,1166,243.9,200.16
+Beetle Wing,0.0,BIC-M,1021.0,1166,105.49,111.64
+Beetle Wing,0.0,BIC-L,815.8,1166,81.03,68.28
+Beetle Wing,2.5,BIC-H,1345.0,794,166.09,182.45
+Beetle Wing,2.5,BIC-M,980.5,794,71.83,100.77
+Beetle Wing,2.5,BIC-L,783.4,794,55.18,62.13
+Beetle Wing,5.0,BIC-H,1267.0,732,153.12,159.65
+Beetle Wing,5.0,BIC-M,905.5,732,66.22,83.35
+Beetle Wing,5.0,BIC-L,738.1,732,50.87,54.31

@@ -1,0 +1,10 @@
+Core_Design,Hemp_Content_pct,Core_Density_kg_m3,Frequency_fxz_Hz,Shear_Modulus_Gxz_MPa,Damping_Ratio
+Honeycomb,0.0,172.94,1120.0,126.2,0.0069
+Honeycomb,2.5,117.76,920.0,82.11,0.0443
+Honeycomb,5.0,108.56,820.0,64.44,0.0283
+Lotus Root,0.0,98.05,940.0,92.38,0.0551
+Lotus Root,2.5,66.77,890.29,82.73,0.0603
+Lotus Root,5.0,61.55,810.0,67.37,0.0476
+Beetle Wing,0.0,105.48,1100.0,137.4,0.0196
+Beetle Wing,2.5,71.83,922.5,87.03,0.0276
+Beetle Wing,5.0,66.22,840.0,70.29,0.0434

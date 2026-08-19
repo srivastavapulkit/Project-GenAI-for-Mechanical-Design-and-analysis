@@ -1,0 +1,28 @@
+Core_Type,Config,Hemp_Content_pct,Buckling_Load_SS_kN,Buckling_Load_CC_kN,Buckling_Load_CF_kN
+Honeycomb,HIC-H,0.0,20.08,32.35,11.02
+Honeycomb,HIC-H,2.5,19.42,30.64,10.81
+Honeycomb,HIC-H,5.0,18.44,28.2,10.48
+Honeycomb,HIC-M,0.0,16.46,23.72,9.8
+Honeycomb,HIC-M,2.5,16.1,22.97,9.67
+Honeycomb,HIC-M,5.0,14.69,20.14,9.14
+Honeycomb,HIC-L,0.0,11.57,14.66,7.84
+Honeycomb,HIC-L,2.5,10.9,13.59,7.53
+Honeycomb,HIC-L,5.0,9.96,12.15,7.07
+Lotus Root,LIC-H,0.0,22.13,38.08,11.67
+Lotus Root,LIC-H,2.5,21.48,36.19,11.47
+Lotus Root,LIC-H,5.0,20.5,33.48,11.16
+Lotus Root,LIC-M,0.0,16.42,23.65,9.79
+Lotus Root,LIC-M,2.5,15.6,21.95,9.49
+Lotus Root,LIC-M,5.0,14.07,18.97,8.9
+Lotus Root,LIC-L,0.0,11.92,15.22,8.0
+Lotus Root,LIC-L,2.5,11.22,14.09,7.68
+Lotus Root,LIC-L,5.0,10.24,12.57,7.21
+Beetle Wing,BIC-H,0.0,22.34,38.72,11.74
+Beetle Wing,BIC-H,2.5,21.68,36.77,11.53
+Beetle Wing,BIC-H,5.0,20.69,33.98,11.21
+Beetle Wing,BIC-M,0.0,17.86,26.84,10.29
+Beetle Wing,BIC-M,2.5,17.02,24.94,10.0
+Beetle Wing,BIC-M,5.0,15.44,21.62,9.43
+Beetle Wing,BIC-L,0.0,13.56,18.04,8.7
+Beetle Wing,BIC-L,2.5,12.79,16.68,8.38
+Beetle Wing,BIC-L,5.0,11.71,14.88,7.9

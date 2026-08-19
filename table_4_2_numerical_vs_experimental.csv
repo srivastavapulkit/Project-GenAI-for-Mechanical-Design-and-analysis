@@ -1,0 +1,10 @@
+Core_Design,Hemp_Content_pct,Numerical_fxz_Hz,Experimental_fxz_Hz,Numerical_Gxz_MPa,Experimental_Gxz_MPa,Error_pct
+Honeycomb,0.0,986.25,1120.0,95.3,126.2,32.4
+Honeycomb,2.5,966.86,920.0,91.32,82.11,10.1
+Honeycomb,5.0,892.96,820.0,77.08,64.44,16.4
+Lotus Root,0.0,951.02,940.0,95.09,92.38,2.84
+Lotus Root,2.5,913.29,890.29,86.15,82.73,3.96
+Lotus Root,5.0,843.49,810.0,71.6,67.37,5.9
+Beetle Wing,0.0,1020.9,1100.0,111.64,137.4,23.0
+Beetle Wing,2.5,980.45,922.5,100.77,87.03,13.6
+Beetle Wing,5.0,905.52,840.0,83.35,70.29,15.7

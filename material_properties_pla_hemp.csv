@@ -1,0 +1,4 @@
+Material,Hemp_Content_pct,Tensile_Strength_N,Static_Youngs_Modulus_GPa,FEM_Input_Elastic_Modulus_GPa,Density_kg_m3,Elongation_at_Break_mm,Vibration_Peak_Frequency_Hz,Dynamic_Youngs_Modulus_GPa,Loss_Factor
+Pure_PLA,0.0,169.5,3.2,2.8,1166,5.2,400.6,3.6,0.0399
+PLA_H2.5,2.5,237.0,3.76,2.58,794,5.65,335.6,2.41,0.0834
+PLA_H5,5.0,221.3,4.09,2.2,732,5.7,349.4,2.37,0.0343

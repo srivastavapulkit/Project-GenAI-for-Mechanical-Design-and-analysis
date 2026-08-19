@@ -1,0 +1,10 @@
+Core_Type,Hemp_Content_pct,Experimental_FRF_Peak_Hz,RZT_Prediction_Hz,Error_pct
+Honeycomb,0.0,251.9,279.6,11.0
+Honeycomb,2.5,253.9,289.5,14.0
+Honeycomb,5.0,260.7,284.2,9.0
+Lotus Root,0.0,270.7,305.9,13.0
+Lotus Root,2.5,291.0,314.3,8.0
+Lotus Root,5.0,275.6,308.7,12.0
+Beetle Wing,0.0,270.9,311.5,15.0
+Beetle Wing,2.5,290.0,318.9,10.0
+Beetle Wing,5.0,280.7,312.9,11.5
